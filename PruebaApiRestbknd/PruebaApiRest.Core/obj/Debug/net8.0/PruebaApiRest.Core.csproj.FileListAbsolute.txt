@@ -1,0 +1,15 @@
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaApiRest.Core.csproj.AssemblyReference.cache
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaApiRest.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaApiRest.Core.AssemblyInfoInputs.cache
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaApiRest.Core.AssemblyInfo.cs
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaApiRest.Core.csproj.CoreCompileInputs.cache
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\bin\Debug\net8.0\PruebaApiRest.Core.deps.json
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\bin\Debug\net8.0\PruebaApiRest.Core.dll
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\bin\Debug\net8.0\PruebaApiRest.Core.pdb
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\bin\Debug\net8.0\PruebaApiRest.Compartido.dll
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\bin\Debug\net8.0\PruebaApiRest.Compartido.pdb
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaAp.068C8CC3.Up2Date
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaApiRest.Core.dll
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\refint\PruebaApiRest.Core.dll
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\PruebaApiRest.Core.pdb
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Core\obj\Debug\net8.0\ref\PruebaApiRest.Core.dll

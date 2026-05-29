@@ -1,0 +1,43 @@
+<div class="form-container">
+
+  <h1>Crear Producto</h1>
+
+  <form (ngSubmit)="guardar()" #crearForm="ngForm">
+
+    <input
+      name="nombre"
+      [(ngModel)]="producto.nombre"
+      placeholder="Nombre"
+      required
+    />
+
+    <input
+      name="descripcion"
+      [(ngModel)]="producto.descripcion"
+      placeholder="Descripción"
+      required
+    />
+
+    <input
+      name="precio"
+      type="number"
+      [(ngModel)]="producto.precio"
+      placeholder="Precio"
+      required
+    />
+
+    <input
+      name="cantidad"
+      type="number"
+      [(ngModel)]="producto.cantidad"
+      placeholder="Cantidad"
+      required
+    />
+
+    <button type="submit" [disabled]="crearForm.invalid">
+      Guardar
+    </button>
+
+  </form>
+
+</div>

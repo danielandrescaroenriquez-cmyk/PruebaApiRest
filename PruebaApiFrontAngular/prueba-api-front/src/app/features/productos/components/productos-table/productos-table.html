@@ -1,0 +1,59 @@
+<div *ngIf="isLoading" class="loading">Cargando productos...</div>
+
+<div *ngIf="!isLoading">
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+  <table *ngIf="productos.length; else emptyState">
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Descripción</th>
+        <th>Precio</th>
+        <th>Cantidad</th>
+        <th>Ajustes</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let producto of productos">
+        <td>{{ producto.nombre }}</td>
+        <td>{{ producto.descripcion }}</td>
+        <td>{{ producto.precio }}</td>
+        <td>{{ producto.cantidad }}</td>
+        <td>
+          <button
+            type="button"
+            class="descontar-btn"
+            (click)="descontar.emit(producto)">
+            -1
+          </button>
+          <button
+            type="button"
+            class="increment-btn"
+            (click)="incrementar.emit(producto)">
+            +1
+          </button>
+        </td>
+        <td>
+          <button
+            type="button"
+            class="view-btn"
+            (click)="view.emit(producto)">
+            Ver
+          </button>
+          <button
+            type="button"
+            class="edit-btn"
+            (click)="edit.emit(producto)">
+            Editar
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #emptyState>
+    <div class="empty">No hay productos disponibles.</div>
+  </ng-template>
+</div>
+

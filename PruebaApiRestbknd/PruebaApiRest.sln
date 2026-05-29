@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaApiRest.Presentacion", "PruebaApiRest.Presentacion\PruebaApiRest.Presentacion.csproj", "{15AAE9DB-8CC4-4445-9DA4-65FCA2CAFF44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaApiRest.Core", "PruebaApiRest.Core\PruebaApiRest.Core.csproj", "{5D38FFD8-AB9E-4CA1-B737-1D216170EB09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaApiRest.Infraestructura", "PruebaApiRest.Infraestructura\PruebaApiRest.Infraestructura.csproj", "{B79DDB59-2183-48C8-BBF4-924203399054}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaApiRest.Compartido", "PruebaApiRest.Compartido\PruebaApiRest.Compartido.csproj", "{125D6F17-91E0-4EED-B205-AAEE50ECA707}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaApiRest.Tests", "PruebaApiRest.Tests\PruebaApiRest.Tests.csproj", "{AFCC83B7-6E2B-FD45-FC13-EDA3D357B616}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15AAE9DB-8CC4-4445-9DA4-65FCA2CAFF44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15AAE9DB-8CC4-4445-9DA4-65FCA2CAFF44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15AAE9DB-8CC4-4445-9DA4-65FCA2CAFF44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15AAE9DB-8CC4-4445-9DA4-65FCA2CAFF44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D38FFD8-AB9E-4CA1-B737-1D216170EB09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D38FFD8-AB9E-4CA1-B737-1D216170EB09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D38FFD8-AB9E-4CA1-B737-1D216170EB09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D38FFD8-AB9E-4CA1-B737-1D216170EB09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B79DDB59-2183-48C8-BBF4-924203399054}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B79DDB59-2183-48C8-BBF4-924203399054}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B79DDB59-2183-48C8-BBF4-924203399054}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B79DDB59-2183-48C8-BBF4-924203399054}.Release|Any CPU.Build.0 = Release|Any CPU
+		{125D6F17-91E0-4EED-B205-AAEE50ECA707}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{125D6F17-91E0-4EED-B205-AAEE50ECA707}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{125D6F17-91E0-4EED-B205-AAEE50ECA707}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{125D6F17-91E0-4EED-B205-AAEE50ECA707}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFCC83B7-6E2B-FD45-FC13-EDA3D357B616}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFCC83B7-6E2B-FD45-FC13-EDA3D357B616}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFCC83B7-6E2B-FD45-FC13-EDA3D357B616}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFCC83B7-6E2B-FD45-FC13-EDA3D357B616}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

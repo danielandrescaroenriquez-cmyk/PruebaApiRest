@@ -1,0 +1,35 @@
+<div class="container">
+
+  <div class="header">
+
+    <h1>Productos</h1>
+    <button routerLink="/crear">
+      + Agregar Producto
+    </button>
+
+  </div>
+
+  <input
+    type="text"
+    placeholder="Buscar producto..."
+    class="search-input"
+    (input)="onSearch($event)"
+    [disabled]="isLoading"
+  />
+
+  <div class="date-filters">
+    <label>Desde: <input type="date" (change)="onDateChange()" [(ngModel)]="fromDate" /></label>
+    <label>Hasta: <input type="date" (change)="onDateChange()" [(ngModel)]="toDate" /></label>
+  </div>
+
+  <app-productos-table
+    [productos]="productosFiltrados"
+    [isLoading]="isLoading"
+    [errorMessage]="errorMessage"
+    (edit)="editar($event)"
+    (view)="ver($event)"
+    (descontar)="descontar($event)"
+    (incrementar)="incrementar($event)">
+  </app-productos-table>
+
+</div>

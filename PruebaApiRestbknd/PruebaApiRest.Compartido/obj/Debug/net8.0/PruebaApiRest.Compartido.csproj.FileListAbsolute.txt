@@ -1,0 +1,12 @@
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\bin\Debug\net8.0\PruebaApiRest.Compartido.deps.json
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\bin\Debug\net8.0\PruebaApiRest.Compartido.dll
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\bin\Debug\net8.0\PruebaApiRest.Compartido.pdb
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\PruebaApiRest.Compartido.csproj.AssemblyReference.cache
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\PruebaApiRest.Compartido.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\PruebaApiRest.Compartido.AssemblyInfoInputs.cache
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\PruebaApiRest.Compartido.AssemblyInfo.cs
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\PruebaApiRest.Compartido.csproj.CoreCompileInputs.cache
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\PruebaApiRest.Compartido.dll
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\refint\PruebaApiRest.Compartido.dll
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\PruebaApiRest.Compartido.pdb
+C:\Users\lilia\OneDrive\Documents\pruebaDanielCaro\PruebaApiRestbknd\PruebaApiRest.Compartido\obj\Debug\net8.0\ref\PruebaApiRest.Compartido.dll

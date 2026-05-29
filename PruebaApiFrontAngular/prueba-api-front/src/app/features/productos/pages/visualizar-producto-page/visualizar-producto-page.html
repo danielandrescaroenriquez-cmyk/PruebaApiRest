@@ -1,0 +1,18 @@
+<div class="view-container">
+
+  <h1 *ngIf="producto">Ver Producto</h1>
+
+  <div *ngIf="isLoading" class="loading">Cargando...</div>
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+  <div *ngIf="producto && !isLoading">
+    <p><strong>Nombre:</strong> {{ producto.nombre }}</p>
+    <p><strong>Descripción:</strong> {{ producto.descripcion }}</p>
+    <p><strong>Precio:</strong> {{ producto.precio }}</p>
+    <p><strong>Cantidad:</strong> {{ producto.cantidad }}</p>
+    <p *ngIf="producto.fecha_registro"><strong>Fecha registro:</strong> {{ producto.fecha_registro | date }}</p>
+
+    <button routerLink="/">Volver</button>
+  </div>
+
+</div>

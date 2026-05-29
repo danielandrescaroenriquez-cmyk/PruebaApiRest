@@ -1,0 +1,46 @@
+<div class="form-container">
+
+  <h1>Editar Producto</h1>
+
+  <div *ngIf="isLoading" class="loading">Cargando datos del producto...</div>
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+  <form *ngIf="!isLoading && !errorMessage" (ngSubmit)="actualizar()" #editarForm="ngForm">
+
+    <input
+      name="nombre"
+      [(ngModel)]="producto.nombre"
+      placeholder="Nombre"
+      required
+    />
+
+    <input
+      name="descripcion"
+      [(ngModel)]="producto.descripcion"
+      placeholder="Descripción"
+      required
+    />
+
+    <input
+      name="precio"
+      type="number"
+      [(ngModel)]="producto.precio"
+      placeholder="Precio"
+      required
+    />
+
+    <input
+      name="cantidad"
+      type="number"
+      [(ngModel)]="producto.cantidad"
+      placeholder="Cantidad"
+      required
+    />
+
+    <button type="submit" [disabled]="editarForm.invalid">
+      Actualizar
+    </button>
+
+  </form>
+
+</div>
